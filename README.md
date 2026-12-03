@@ -1,4 +1,6 @@
 Field IT Help Desk Lab
+
+
 I documented eight simulated Windows help desk tickets covering troubleshooting, incident escalation, access requests, employee onboarding and offboarding, and Windows update verification. I ran DNS checks in PowerShell, tested browser access, and evaluated a sample patch rollout with a Python script. The users, devices, and jobsites in the scenarios are fictional.
 Project highlights
 Ticket	What I did
