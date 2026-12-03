@@ -1,0 +1,28 @@
+Ticket ID: HD-105
+Title: Scheduling website unavailable at one jobsite
+Type: Simulated help desk incident
+Priority: P2
+Status: Escalated to network support
+
+Reports linked to this incident:
+8:05 AM — Employee A at Site A cannot open the scheduling website.
+8:09 AM — Employee B at Site A reports the same issue.
+8:13 AM — Employee C at Site A reports the same issue.
+8:15 AM — An employee at Site B confirms the website works there.
+
+Impact:
+Three employees at Site A need the schedule for a morning meeting.
+An offline copy is available, so they can continue working.
+
+Action:
+Grouped the three reports under HD-105 and handed the incident
+to network support. Shared the affected site, the report times,
+and the fact that Site B can still open the website.
+
+Next step:
+Network support will investigate from Site A. The cause is unknown.
+Keep the ticket open until someone at Site A confirms the website works.
+
+Update to the caller:
+“Network support is investigating the reports from your site.
+Please use the offline schedule for now. I’ll update you at 8:45 AM.”

@@ -1,0 +1,26 @@
+Ticket ID: HD-103
+Title: WinGet could not find the requested app
+Type: Simulated help desk ticket
+
+Reported issue:
+The user expected 7-Zip to be installed but couldn’t find it.
+
+Troubleshooting:
+1. Tried a lookup using the simulated incorrect package ID.
+   Result: No package found matching input criteria.
+2. Searched for 7-Zip by name and checked the ID 7zip.7zip.
+   Result: Name                  Id                   Version         Match              Source
+------------------------------------------------------------------------------------
+7-Zip                 7zip.7zip            26.06           ProductCode: 7-zip winget
+7-Zip ZS Non Darkmode mcmilk.7zip-zstd-ndm 26.02-v1.5.7-R2 Tag: 7-zip         winget
+7-Zip ZS              mcmilk.7zip-zstd     26.02-v1.5.7-R2 Tag: 7-zip         winget
+Dark7zip              ozone10.7zip.Dark    26.02-0.70.0    Tag: 7-zip         winget
+7zr                   7zip.7zr             26.06           Tag: 7-zipextra    winget
+
+Action:
+Searched for 7-Zip by name, found the correct package ID
+(7zip.7zip), and verified that WinGet could find the package
+using that exact ID.
+
+Status:
+Correct package identified. Installation and launch are pending.

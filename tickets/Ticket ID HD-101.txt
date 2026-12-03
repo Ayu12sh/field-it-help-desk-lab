@@ -1,0 +1,49 @@
+Ticket ID: HD-101
+Title: Scheduling website won’t open at one jobsite
+Type: Simulated help desk ticket
+Priority: P2
+Status: Escalated to network support. Investigation pending.
+
+Reported issue:
+The caller’s laptop shows it is connected to Wi-Fi, but the
+scheduling website won’t open. It worked yesterday, and the
+caller needs the schedule for a morning meeting.
+
+Questions I would ask:
+1. What exact error message do you see?
+2. Can you open other websites?
+3. Is anyone else at your jobsite having the same problem?
+
+Scope and impact (simulated):
+Three employees at the same jobsite cannot open the scheduling
+website. An employee at another jobsite can still open it.
+I assigned P2 because several employees are affected and need
+the schedule soon. An offline copy is available for the meeting.
+
+Troubleshooting on my lab computer:
+1. Ran nslookup example.com. My usual DNS server returned four
+   IP addresses.
+2. Ran nslookup example.com 127.0.0.1. The simulated lookup
+   returned "No response from server."
+3. Opened https://example.com in my browser. The page loaded.
+
+Assessment:
+The normal DNS lookup and browser check worked on my lab
+computer. The simulated lookup to my own computer failed.
+The caller reports suggest a shared issue at one jobsite.
+The cause is still unknown.
+
+Action and next step (simulated):
+Escalated the incident to network support with the affected
+site, number of users, and reported impact. Network support
+will investigate from the affected site. After a fix, ask a
+caller there to reopen the scheduling website before closing
+the ticket.
+
+Workaround:
+Use the offline schedule for the morning meeting.
+
+Update to the caller:
+“Several employees at your site are having the same issue.
+I’ve sent it to network support. Please use the offline
+schedule for the meeting. I’ll update you in 30 minutes.”

@@ -1,0 +1,18 @@
+Ticket ID: HD-104
+Title: Browser video plays without sound
+Type: Simulated help desk ticket
+
+Reported issue:
+The video was playing, but the user couldn’t hear it.
+
+Checks:
+Confirmed the video was playing and the main volume was on.
+Found that the browser was muted in Windows Volume mixer.
+
+Action:
+Unmuted the browser in Volume mixer.
+
+Verification:
+Replayed the same video and confirmed that the sound returned.
+
+Status: Resolved.

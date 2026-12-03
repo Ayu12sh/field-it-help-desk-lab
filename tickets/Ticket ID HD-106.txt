@@ -1,0 +1,27 @@
+Ticket ID: HD-106
+Title: Employee requests access to a shared team folder
+Type: Simulated help desk ticket
+Status: Pending approval
+
+Reported issue:
+The employee cannot open the team folder and asks for the
+same access as their supervisor.
+
+Questions I would ask:
+1. Which folder do you need to open?
+2. What error message do you see?
+3. Do you need to view files or edit them?
+4. Has the folder owner approved your request?
+
+Action:
+Recorded the requested folder and asked the folder owner to
+confirm the access the employee needs. No permissions were changed.
+
+Next step:
+Once approved, have the authorized team grant the specific access.
+Ask the employee to open the folder and confirm they can do
+the approved task. Keep the ticket pending until then.
+
+Update to the employee:
+“I’ve recorded your request. I’ll check with the folder owner
+to confirm what access you need and update you when I hear back.”

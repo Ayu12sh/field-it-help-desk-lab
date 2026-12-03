@@ -1,0 +1,18 @@
+Ticket ID: HD-102
+Title: PDF did not appear after printing
+Type: Simulated help desk ticket
+
+Reported issue:
+The caller clicked Print but couldn’t find the PDF.
+
+Checks:
+Confirmed that Microsoft Print to PDF was selected and that
+the save prompt was canceled during the first attempt.
+
+Fix:
+Printed again and saved the PDF in Downloads.
+
+Verification:
+Opened HD-102-Test-Print.pdf and confirmed the test text appeared.
+
+Status: Resolved.

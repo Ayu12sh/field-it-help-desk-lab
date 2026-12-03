@@ -1,0 +1,31 @@
+Ticket ID: HD-107
+Title: Set up and offboard a field employee
+Type: Simulated help desk walkthrough
+Employee: Field User 01
+Laptop: LAB-WS01
+
+Onboarding:
+1. Confirm the employee’s start date, assigned laptop, and
+   approved access with their manager.
+2. Set up their standard account in Active Directory, the
+   system that manages employee accounts and access.
+3. Add the employee to the approved group for their role.
+4. Check Windows updates, Wi-Fi, and required apps.
+5. Have the employee sign in and open the team folder.
+   Verify they can access the approved folder and that a
+   restricted test folder still denies access.
+
+Offboarding:
+1. Confirm the departure request and the exact time access
+   should end.
+2. At the approved time, have the authorized IT technician
+   disable the account.
+3. Verify the account is disabled and test a new online
+   sign-in from a connected lab laptop.
+4. Record whether the laptop and charger were returned.
+5. Hand off any cloud account or active session checks to
+   the team responsible for those services.
+
+Status:
+Walkthrough complete. Account setup, sign-in, and device
+return were simulated and were not tested on a real device.
